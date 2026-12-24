@@ -1,0 +1,43 @@
+* {
+    min-height: 0;
+    font-family: GoogleSansCode Nerd Font;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+window#waybar {
+    background: #8000FF00;
+}
+
+#clock,
+#network,
+#custom-power,
+#tray,
+#idle_inhibitor,
+#window {
+    margin: 0px 0px;
+    padding: 4px 4px 4px 4px;
+
+    border-radius: 4;
+
+    color: #ffffff;
+    text-shadow: 0px 0px 4px #00000080;
+}
+
+#clock:hover,
+#network:hover,
+#tray:hover,
+#idle_inhibitor:hover,
+#window:hover {
+    background-color: #8000FF80;
+}
+
+#custom-power:hover {
+    color: #8000FF;
+}
+
+#workspaces button {
+    padding: 4px 4px 4px 4px;
+    color: #ffffff;
+    text-shadow: 0px 0px 4px #000000FF;
+}
